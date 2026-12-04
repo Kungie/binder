@@ -4,7 +4,7 @@
 
 <h1 align="center">Binder</h1>
 
-<p align="center">One Mac window for a developer's workshop: tasks for you and a Claude Code agent, GitHub projects, your home server and what runs on it, devices, your exit nodes as a VPN and a 3D printer.</p>
+<p align="center">One Mac app for a developer's workshop: tasks for you and a Claude Code agent, GitHub projects, your home server and what runs on it, devices, your exit nodes as a VPN and a 3D printer.</p>
 
 <p align="center">
   <a href="https://github.com/Kungie/binder/releases/latest"><img src="https://img.shields.io/github/v/release/Kungie/binder?label=release&color=1c1c1f&labelColor=0b0b0c" alt="Latest release"></a>
